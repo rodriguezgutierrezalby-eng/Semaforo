@@ -1007,7 +1007,7 @@ GameObject:
   - component: {fileID: 2081730665}
   - component: {fileID: 2081730664}
   - component: {fileID: 2081730663}
-  - component: {fileID: 2081730662}
+  - component: {fileID: 2081730667}
   m_Layer: 0
   m_Name: SEMAFORO
   m_TagString: Untagged
@@ -1015,22 +1015,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &2081730662
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2081730661}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 73017cbfc288e404f939311e3078a4a6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SemaforEnum
-  redLight: {fileID: 2068962118}
-  greenLight: {fileID: 1943788847}
-  orangeLight: {fileID: 1328873492}
-  timeGreen: 15
 --- !u!65 &2081730663
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1128,6 +1112,22 @@ Transform:
   - {fileID: 1368074353}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2081730667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2081730661}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ff82056ffa51e34198cee8b8a3d7b2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SemaforoEnum
+  estadoSemaforo: 0
+  luzRoja: {fileID: 2068962118}
+  luzVerde: {fileID: 1943788847}
+  luzAmarillo: {fileID: 1328873492}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
